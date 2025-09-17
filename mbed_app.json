@@ -1,0 +1,7 @@
+{
+    "target_overrides": {
+        "*": {
+            "target.cpu_features_remove": ["DSP", "FP"]
+        }
+    }
+}
